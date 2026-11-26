@@ -149,6 +149,9 @@ const FUNDING = [
 /* ---------------- Gallery ----------------
    date("YYYY-MM") 기준으로 최신순 자동 정렬됩니다. 배열에 적는 순서는 신경 쓰지 않아도 됩니다. */
 const GALLERY = [
+  { src: "assets/img/gallery/khbm2026-fall.webp",    date: "2026-11", caption: "KHBM 2026 Fall Conference" },
+  { src: "assets/img/gallery/khbm2026.webp",         date: "2026-11", caption: "KHBM 2026" },
+  { src: "assets/img/gallery/khbm2026-labdinner.webp", date: "2026-11", caption: "Lab dinner — KHBM 2026" },
   { src: "assets/img/gallery/bordeaux-evening.webp", date: "2026-06", caption: "Evening in Bordeaux" },
   { src: "assets/img/gallery/kosombe2025-fall.webp", date: "2025-11", caption: "KOSOMBE 2025 Fall Conference" },
   { src: "assets/img/gallery/miccai2025.webp",       date: "2025-09", caption: "MICCAI 2025" },
