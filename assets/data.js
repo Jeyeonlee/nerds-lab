@@ -108,6 +108,10 @@ const ALUMNI = [
 /* ---------------- News ----------------
    date("YYYY.MM") 기준으로 최신순 자동 정렬됩니다. 배열에 적는 순서는 신경 쓰지 않아도 됩니다. */
 const NEWS = [
+  { date: "2026.11", text: "<strong>Kyunsoo Kim</strong> published \"Effects of Ambulatory Blood Pressure Monitoring During Polysomnography on Sleep Indices and EEG Power\" in <em>Journal of Clinical Medicine</em>." },
+  { date: "2026.11", text: "<strong>Seong-Jun Chung</strong> published \"Heterogeneous evolutionary trajectories of striatal dopamine depletion and cerebral hypoperfusion in Parkinson's disease\" in <em>Parkinsonism &amp; Related Disorders</em>." },
+  { date: "2026.10", text: "<strong>Min-Kyoung Yi</strong> published \"A physiology- and measurement-informed framework for evaluating PPG features in cuffless blood pressure estimation\" in <em>Physiological Measurement</em>." },
+  { date: "2026.10", text: "<strong>Chan-Woo Park</strong> published \"Reply: Cerebral hypoperfusion, not amyloid, initiates the brain-first subtype in Lewy body dementia\" in <em>Brain</em>." },
   { date: "2026.08", text: "<strong>Junyong Jang</strong> published \"Alterations in regional cerebral perfusion in drug-induced Parkinsonism: spatial covariance analyses of early-phase <sup>18</sup>F-FP-CIT PET data\" in <em>Parkinsonism &amp; Related Disorders</em>." },
   { date: "2026.10", text: "<strong>Donghun Kang</strong> published \"Analysis of taVNS effects on baroreflex sensitivity and autonomic nervous system regulation during head-up tilt test\" in <em>Scientific Reports</em>." },
   { date: "2026.09", text: "The lab was awarded a <strong>보건복지부 한국형 ARPA-H</strong> grant for <em>CHAIN: 헬스케어 Agentic AI 통합 네트워크</em> (2026–2030)." },
@@ -224,6 +228,10 @@ const JOURNALS = {
    me:2 = 저자 목록에 "Lee J"가 두 번 나올 때 두 번째가 Jeyeon Lee인 경우(기본은 첫 번째). */
 const PUBS = [
   /* 2026 */
+  { y:2026, me:2, a:"Kim J, Kang D, Lee J, Han J, Lee J, Yi MK, Kim BS, Kim HJ, Park J, Kim IY", t:"Effects of Ambulatory Blood Pressure Monitoring During Polysomnography on Sleep Indices and EEG Power", j:"Journal of Clinical Medicine, 15(21), 8759", d:"10.3390/jcm15218759" },
+  { y:2026, ca:true, a:"Chung SJ, Sun Y, Choi Y, Lee PH, Lee J", t:"Heterogeneous evolutionary trajectories of striatal dopamine depletion and cerebral hypoperfusion in Parkinson's disease", j:"Parkinsonism & Related Disorders, 152", d:"10.1016/j.parkreldis.2026.108725" },
+  { y:2026, me:2, a:"Yi MK, Lee J, Lee J, Kim IY", t:"A physiology- and measurement-informed framework for evaluating PPG features in cuffless blood pressure estimation", j:"Physiological Measurement, 47(10), 105022", d:"10.1088/1361-6579/aeb063" },
+  { y:2026, a:"Park CW, Choi Y, Lee J, Chung SJ", t:"Reply: Cerebral hypoperfusion, not amyloid, initiates the brain-first subtype in Lewy body dementia", j:"Brain, awag384", d:"10.1093/brain/awag384" },
   { y:2026, ca:true, me:3, a:"Lee G, Kang D, Lee J, Lee J, Lee J, Kim IY", t:"Analysis of taVNS effects on baroreflex sensitivity and autonomic nervous system regulation during head-up tilt test", j:"Scientific Reports", d:"10.1038/s41598-026-75522-z", img:"assets/img/pubs/tavns-baroreflex.webp" },
   { y:2026, a:"Corriveau-Lecavalier N, Zhang G, Botha H, Barnard LR, Wiste HJ, Dicks E, Gogineni VR, Lee J, …, Jones DT", t:"A model of brain function to predict tau across Alzheimer's disease and related disorders", j:"Nature Communications", d:"10.1038/s41467-026-78300-7", img:"assets/img/pubs/natcomms-tau-model.webp" },
   { y:2026, me:2, a:"Yi MK, Kim J, Lee J, Lee J, Kim IY", t:"Robust free-living arterial stiffness trend tracking from 25-Hz wearable photoplethysmography under motion artifacts and missingness", j:"Measurement, 292, 123175", d:"10.1016/j.measurement.2026.123175", img:"assets/img/pubs/ppg-arterial-stiffness.webp" },
