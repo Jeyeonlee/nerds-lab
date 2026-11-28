@@ -116,17 +116,17 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
 .card .cnum{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent);margin-bottom:8px}
 
 /* ---------- research ---------- */
-.rblock{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:80px}
+.rblock{margin-bottom:56px}
 .rblock:last-child{margin-bottom:0}
-.rblock:nth-child(even) .rtext{order:2}
+
 .rnum{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.18em;margin-bottom:12px}
 .rblock h3{font-size:27px;margin-bottom:10px}
 .rlead{font-size:17.5px;color:var(--ink);font-weight:500;margin:0 0 14px}
 .rblock p{margin:0 0 20px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
 .tags li{font-size:12.5px;font-weight:600;color:var(--navy);background:var(--accent-soft);padding:5px 12px;border-radius:999px}
-.rfig{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;
-  box-shadow:0 12px 40px rgba(13,27,42,.07);margin:0}
+
+
 
 /* ---------- funding ---------- */
 .fund-sec{margin-top:78px;padding-top:56px;border-top:1px solid var(--line)}
@@ -255,8 +255,8 @@ footer a{color:#b9c8d6}
   .tabs a{padding:10px 10px;font-size:14px}
 }
 @media(max-width:900px){
-  .rblock{grid-template-columns:1fr;gap:28px}
-  .rblock:nth-child(even) .rtext{order:0}
+
+
   .grid-people{grid-template-columns:repeat(3,1fr)}
   .cgrid{grid-template-columns:1fr;gap:34px}
   .gal{grid-template-columns:repeat(3,1fr)}
