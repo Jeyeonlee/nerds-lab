@@ -29,41 +29,41 @@ const RESEARCH = [
     id: "neuro-ai", fig: "assets/img/research/neuro-ai.svg",
     num: "01",
     title: "Neurodegenerative Disease AI",
-    lead: "PET and MRI turned into actionable biomarkers for Alzheimer\'s, Parkinson\'s, and Lewy body disease.",
+    lead: "Developing AI-driven biomarkers for early diagnosis, subtype stratification, and copathology detection in neurodegenerative disease.",
     body:
-      "We develop deep learning and latent-space models that extract disease signals from multimodal neuroimaging — " +
-      "tau PET, amyloid PET, FDG-PET, and structural MRI. Our models track spatiotemporal " +
-      "progression of dopamine depletion and cerebral hypoperfusion across PD subtypes, synthesize missing " +
-      "modalities, and predict conversion to dementia. All work is developed in close collaboration with " +
-      "clinical neurologists so that model outputs stay interpretable and actionable at the point of care.",
-    tags: ["Tau / amyloid PET", "FDG-PET", "PD · AD · LBD phenotyping", "Disease progression modeling"]
+      "We apply machine learning and deep learning to multimodal neuroimaging (PET, MRI) and brain signals " +
+      "(EEG, fNIRS) to identify and validate biomarkers for neurodegenerative diseases including Alzheimer\'s, " +
+      "Parkinson\'s, and Lewy body disease. Key goals include detecting disease at the earliest possible stage, " +
+      "stratifying heterogeneous patient subtypes, and characterizing copathology — the co-occurrence of " +
+      "multiple proteinopathies that complicates both clinical diagnosis and prognosis.",
+    tags: ["PET · MRI · EEG · fNIRS", "Early diagnosis", "Subtype stratification", "Copathology", "Disease biomarkers"]
   },
   {
     id: "brain-body", fig: "assets/img/research/brain-body.svg",
     title: "Brain–Body Physiology & Autonomic Nervous System",
     num: "02",
-    lead: "How the heart, lungs, and sleep drive fluid dynamics, clearance, and autonomic regulation in the brain.",
+    lead: "Studying glymphatic dynamics using multimodal sleep data, and developing methods to modulate glymphatic clearance and autonomic function.",
     body:
       "The glymphatic system clears metabolic waste from the brain during sleep, and autonomic balance shapes " +
-      "both short-term cardiovascular function and long-term neurodegeneration risk. We use real-time " +
-      "phase-contrast MRI, rsfMRI, and overnight polysomnography to quantify how respiration and sleep depth " +
-      "drive cerebrospinal fluid circulation. In parallel, we study autonomic modulation through transcutaneous " +
-      "vagus nerve stimulation (taVNS), head-up tilt testing, and HRV analysis — asking when and how " +
-      "stimulation can restore baroreflex sensitivity.",
-    tags: ["CSF / glymphatic flow", "Sleep & respiration", "taVNS", "Baroreflex & HRV", "Real-time MRI"]
+      "both short-term cardiovascular function and long-term neurodegeneration risk. We study glymphatic " +
+      "dynamics using multimodal sleep recordings — polysomnography, phase-contrast MRI, EEG, and " +
+      "physiological signals — to understand how sleep architecture and respiration drive cerebrospinal " +
+      "fluid circulation. We also develop methods to modulate glymphatic function and autonomic regulation " +
+      "through interventions including transcutaneous vagus nerve stimulation (taVNS) and sleep optimization.",
+    tags: ["Glymphatic system", "Sleep physiology", "taVNS", "Autonomic regulation", "Phase-contrast MRI"]
   },
   {
     id: "wearable-health", fig: "assets/img/research/wearable-health.svg",
     num: "03",
     title: "Wearable Signals & Digital Health",
-    lead: "Continuous, noninvasive physiological signals — from PPG and ECG to NIRS — reimagined as clinical tools.",
+    lead: "Building digital health solutions from continuous biosignals — ECG, PPG, and beyond — for clinical and real-world monitoring.",
     body:
-      "We build robust, interpretable models for signals that can be recorded continuously and unobtrusively. " +
-      "Current projects include cuffless blood pressure estimation from PPG with personalized topological " +
-      "priors, noninvasive hyperglycemia detection from wearable ECG, sleep staging from photoplethysmography, " +
-      "and cerebral blood flow estimation from NIRS in cardiac arrest patients. In each case the endpoint is " +
-      "a decision a clinician actually has to make — not just a benchmark metric.",
-    tags: ["PPG · ECG · NIRS", "Cuffless blood pressure", "Wearable monitoring", "Interpretable ML", "Bedside & ICU"]
+      "We develop signal processing and machine learning models that extract clinically meaningful information " +
+      "from wearable biosignals including ECG and PPG. Applications span cuffless blood pressure estimation, " +
+      "sleep staging, noninvasive hyperglycemia detection, and cerebral blood flow monitoring — with an " +
+      "emphasis on robust, interpretable models that remain reliable under real-world conditions and " +
+      "translate directly into digital health tools.",
+    tags: ["PPG · ECG · NIRS", "Cuffless blood pressure", "Sleep staging", "Digital health", "Wearable monitoring"]
   }
 ];
 
