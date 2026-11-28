@@ -26,20 +26,20 @@ const SITE = {
 /* ---------------- Research ---------------- */
 const RESEARCH = [
   {
-    id: "neuro-ai", img: "assets/img/research/neuro-ai.svg",
+    id: "neuro-ai", fig: "assets/img/research/neuro-ai.svg",
     num: "01",
     title: "Neurodegenerative Disease AI",
-    lead: "PET, MRI, and SPECT turned into actionable biomarkers for Alzheimer\'s, Parkinson\'s, and Lewy body disease.",
+    lead: "PET and MRI turned into actionable biomarkers for Alzheimer\'s, Parkinson\'s, and Lewy body disease.",
     body:
       "We develop deep learning and latent-space models that extract disease signals from multimodal neuroimaging — " +
-      "tau PET, amyloid PET, FDG-PET, dopamine SPECT, and structural MRI. Our models track spatiotemporal " +
+      "tau PET, amyloid PET, FDG-PET, and structural MRI. Our models track spatiotemporal " +
       "progression of dopamine depletion and cerebral hypoperfusion across PD subtypes, synthesize missing " +
       "modalities, and predict conversion to dementia. All work is developed in close collaboration with " +
       "clinical neurologists so that model outputs stay interpretable and actionable at the point of care.",
-    tags: ["Tau / amyloid PET", "FDG-PET", "Dopamine SPECT", "PD · AD · LBD phenotyping", "Disease progression modeling"]
+    tags: ["Tau / amyloid PET", "FDG-PET", "PD · AD · LBD phenotyping", "Disease progression modeling"]
   },
   {
-    id: "brain-body", img: "assets/img/research/brain-body.svg",
+    id: "brain-body", fig: "assets/img/research/brain-body.svg",
     title: "Brain–Body Physiology & Autonomic Nervous System",
     num: "02",
     lead: "How the heart, lungs, and sleep drive fluid dynamics, clearance, and autonomic regulation in the brain.",
@@ -53,7 +53,7 @@ const RESEARCH = [
     tags: ["CSF / glymphatic flow", "Sleep & respiration", "taVNS", "Baroreflex & HRV", "Real-time MRI"]
   },
   {
-    id: "wearable-health", img: "assets/img/research/wearable-health.svg",
+    id: "wearable-health", fig: "assets/img/research/wearable-health.svg",
     num: "03",
     title: "Wearable Signals & Digital Health",
     lead: "Continuous, noninvasive physiological signals — from PPG and ECG to NIRS — reimagined as clinical tools.",

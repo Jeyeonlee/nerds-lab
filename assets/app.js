@@ -17,7 +17,7 @@
   /* ---------------- home: research cards ---------------- */
   $('#homeCards').innerHTML = RESEARCH.map(r => `
     <a class="card" href="#/research">
-      <div class="thumb"><img src="${r.img}" alt="${esc(r.alt)}" loading="lazy"></div>
+      ${r.img ? `<div class="thumb"><img src="${r.img}" alt="${esc(r.alt)}" loading="lazy"></div>` : ''}
       <div class="cbody">
         <div class="cnum">${r.num}</div>
         <h3>${esc(r.title)}</h3>
@@ -35,7 +35,7 @@
         <p>${esc(r.body)}</p>
         <ul class="tags">${r.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
       </div>
-      ${r.img ? `<figure class="rfig"><img src="${r.img}" alt="${esc(r.title)}" loading="lazy"></figure>` : ''}
+      ${r.fig ? `<figure class="rfig"><img src="${r.fig}" alt="${esc(r.title)}" loading="lazy"></figure>` : ''}
     </div>`).join('');
 
   /* ---------------- funding ---------------- */
