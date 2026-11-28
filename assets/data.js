@@ -105,10 +105,7 @@ const ALUMNI = [
 /* ---------------- News ----------------
    date("YYYY.MM") 기준으로 최신순 자동 정렬됩니다. 배열에 적는 순서는 신경 쓰지 않아도 됩니다. */
 const NEWS = [
-  { date: "2026.11", text: "<strong>Kyunsoo Kim</strong> published \"Effects of Ambulatory Blood Pressure Monitoring During Polysomnography on Sleep Indices and EEG Power\" in <em>Journal of Clinical Medicine</em>." },
-  { date: "2026.11", text: "<strong>Seong-Jun Chung</strong> published \"Heterogeneous evolutionary trajectories of striatal dopamine depletion and cerebral hypoperfusion in Parkinson's disease\" in <em>Parkinsonism &amp; Related Disorders</em>." },
-  { date: "2026.10", text: "<strong>Min-Kyoung Yi</strong> published \"A physiology- and measurement-informed framework for evaluating PPG features in cuffless blood pressure estimation\" in <em>Physiological Measurement</em>." },
-  { date: "2026.10", text: "<strong>Chan-Woo Park</strong> published \"Reply: Cerebral hypoperfusion, not amyloid, initiates the brain-first subtype in Lewy body dementia\" in <em>Brain</em>." },
+  { date: "2026.10", text: "<strong>Yurim Choi</strong> published \"Reply: Cerebral hypoperfusion, not amyloid, initiates the brain-first subtype in Lewy body dementia\" in <em>Brain</em>." },
   { date: "2026.08", text: "<strong>Junyong Jang</strong> published \"Alterations in regional cerebral perfusion in drug-induced Parkinsonism: spatial covariance analyses of early-phase <sup>18</sup>F-FP-CIT PET data\" in <em>Parkinsonism &amp; Related Disorders</em>." },
   { date: "2026.10", text: "<strong>Donghun Kang</strong> published \"Analysis of taVNS effects on baroreflex sensitivity and autonomic nervous system regulation during head-up tilt test\" in <em>Scientific Reports</em>." },
   { date: "2026.09", text: "The lab was awarded a <strong>보건복지부 한국형 ARPA-H</strong> grant for <em>CHAIN: 헬스케어 Agentic AI 통합 네트워크</em> (2026–2030)." },
