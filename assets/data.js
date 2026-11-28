@@ -7,11 +7,10 @@
 const SITE = {
   labName: "NERDs Lab",
   labFull: "Neural Data Science Lab",
-  tagline: "From brain images to bedside signals — building AI biomarkers that work in the clinic.",
+  tagline: "Neural Data Science Lab at Hanyang University.",
   intro:
-    "We combine neuroimaging, physiological signal processing, and machine learning to understand neurodegenerative " +
-    "disease and to build clinical decision-support tools that can be deployed continuously — in the scanner, " +
-    "at the bedside, and on the wrist.",
+    "Our lab develops computational methods for neuroimaging and physiological signal analysis, " +
+    "with applications in neurodegenerative disease and continuous health monitoring.",
   affiliation: "Department of Biomedical Engineering, College of Medicine, Hanyang University",
   contact: {
     address:
