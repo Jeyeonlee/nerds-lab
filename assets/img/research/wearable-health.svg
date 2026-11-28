@@ -1,76 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
-  <rect width="480" height="300" fill="#f4f8fc"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280">
+  <!-- Dark monitor panel -->
+  <rect width="480" height="280" fill="#f4f8fc"/>
+  <rect x="28" y="22" width="424" height="236" rx="12" fill="#0f2a3f"/>
 
-  <!-- Wristband device (center-left) -->
-  <g transform="translate(80,80)">
-    <!-- Wrist shape -->
-    <rect x="20" y="55" width="100" height="130" rx="30" fill="#ddedf7" stroke="#14395c" stroke-width="2"/>
-    <!-- Watch body -->
-    <rect x="10" y="70" width="120" height="100" rx="14" fill="#14395c"/>
-    <rect x="16" y="76" width="108" height="88" rx="10" fill="#1e5278"/>
-    <!-- Screen display lines (signal preview) -->
-    <path d="M22 108 L35 108 L40 92 L46 124 L52 88 L58 124 L64 108 L80 108 L85 96 L90 118 L95 108 L118 108"
-          fill="none" stroke="#5cb8f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Small dots on screen (data points) -->
-    <circle cx="40" cy="92" r="2.5" fill="#5cb8f0"/>
-    <circle cx="52" cy="88" r="2.5" fill="#5cb8f0"/>
-    <circle cx="85" cy="96" r="2.5" fill="#5cb8f0"/>
-    <!-- Wireless signal indicator -->
-    <path d="M97 82 Q105 76 113 82" fill="none" stroke="#5cb8f0" stroke-width="1.8"/>
-    <path d="M100 85 Q105 80 110 85" fill="none" stroke="#5cb8f0" stroke-width="1.5"/>
-    <circle cx="105" cy="88" r="2" fill="#5cb8f0"/>
-    <!-- Sensor LEDs on bottom -->
-    <circle cx="55" cy="168" r="5" fill="#2a7fb8" fill-opacity="0.8"/>
-    <circle cx="85" cy="168" r="5" fill="#2a7fb8" fill-opacity="0.8"/>
+  <!-- Grid lines (subtle) -->
+  <g stroke="#1e3d55" stroke-width="0.8">
+    <line x1="28" y1="90"  x2="452" y2="90"/>
+    <line x1="28" y1="158" x2="452" y2="158"/>
+    <line x1="28" y1="22"  x2="28"  y2="258"/>
+    <line x1="167" y1="22" x2="167" y2="258"/>
+    <line x1="306" y1="22" x2="306" y2="258"/>
+    <line x1="445" y1="22" x2="445" y2="258"/>
   </g>
 
-  <!-- Signal traces (right side) -->
-  <g transform="translate(248,45)">
-    <!-- PPG label & trace -->
-    <text x="0" y="0" font-size="10" fill="#14395c" fill-opacity="0.65" font-family="system-ui,sans-serif"
-          font-weight="700" letter-spacing="0.08em">PPG</text>
-    <line x1="0" y1="30" x2="210" y2="30" stroke="#e8f1f8" stroke-width="1"/>
-    <path d="M0 20 C15 20 18 20 22 8 C26 -4 30 36 34 20 C48 20 65 20 69 8 C73 -4 77 36 81 20 C95 20 115 20 119 8 C123 -4 127 36 131 20 C145 20 160 20 164 8 C168 -4 172 36 176 20 C190 20 210 20 210 20"
-          fill="none" stroke="#2a7fb8" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- ── ECG trace ───────────────────────── -->
+  <text x="44" y="44" font-size="10" fill="#5cb8f0" fill-opacity="0.8" font-family="system-ui,monospace" font-weight="700" letter-spacing="0.1em">ECG</text>
+  <path d="M44,70 L80,70 L85,70 L89,56 L93,84 L97,42 L101,84 L105,68 L115,68
+           L153,68 L158,68 L162,54 L166,82 L170,40 L174,82 L178,66 L188,66
+           L228,66 L233,66 L237,52 L241,80 L245,38 L249,80 L253,64 L263,64
+           L303,64 L308,64 L312,50 L316,78 L320,36 L324,78 L328,62 L338,62
+           L380,62 L385,62 L389,48 L393,76 L397,34 L401,76 L405,60 L418,60 L452,60"
+        fill="none" stroke="#5cb8f0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <!-- ECG label & trace -->
-    <g transform="translate(0,65)">
-      <text x="0" y="0" font-size="10" fill="#14395c" fill-opacity="0.65" font-family="system-ui,sans-serif"
-            font-weight="700" letter-spacing="0.08em">ECG</text>
-      <line x1="0" y1="30" x2="210" y2="30" stroke="#e8f1f8" stroke-width="1"/>
-      <path d="M0 30 L30 30 L35 30 L38 20 L41 42 L44 10 L47 48 L50 25 L54 30 L84 30 L89 30 L92 20 L95 42 L98 10 L101 48 L104 25 L108 30 L140 30 L145 30 L148 20 L151 42 L154 10 L157 48 L160 25 L164 30 L210 30"
-            fill="none" stroke="#2a7fb8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+  <!-- ── PPG trace ───────────────────────── -->
+  <text x="44" y="112" font-size="10" fill="#7ab4d8" fill-opacity="0.8" font-family="system-ui,monospace" font-weight="700" letter-spacing="0.1em">PPG</text>
+  <path d="M44,138 C65,138 68,138 74,124 C80,110 86,146 92,138
+           C108,138 128,138 134,124 C140,110 146,146 152,138
+           C168,138 190,138 196,124 C202,110 208,146 214,138
+           C230,138 252,138 258,124 C264,110 270,146 276,138
+           C292,138 314,138 320,124 C326,110 332,146 338,138
+           C354,138 376,138 382,124 C388,110 394,146 400,138
+           C416,138 438,138 452,138"
+        fill="none" stroke="#7ab4d8" stroke-width="2" stroke-linecap="round"/>
 
-    <!-- NIRS label & trace -->
-    <g transform="translate(0,130)">
-      <text x="0" y="0" font-size="10" fill="#14395c" fill-opacity="0.65" font-family="system-ui,sans-serif"
-            font-weight="700" letter-spacing="0.08em">NIRS</text>
-      <line x1="0" y1="30" x2="210" y2="30" stroke="#e8f1f8" stroke-width="1"/>
-      <path d="M0 30 C20 30 30 28 50 22 C70 16 80 14 100 14 C120 14 130 16 150 22 C170 28 180 30 210 30"
-            fill="none" stroke="#2a7fb8" stroke-width="2.2" stroke-linecap="round"/>
-      <path d="M0 32 C20 32 30 34 50 40 C70 46 80 48 100 48 C120 48 130 46 150 40 C170 34 180 32 210 32"
-            fill="none" stroke="#8bb8d9" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,3"/>
-    </g>
-  </g>
-
-  <!-- Arrow from device to traces -->
-  <path d="M210 150 L242 150" fill="none" stroke="#14395c" stroke-width="1.5" stroke-opacity="0.4" marker-end="url(#arr3)"/>
+  <!-- ── SpO2 / NIRS trace ───────────────── -->
+  <text x="44" y="180" font-size="10" fill="#2a7fb8" fill-opacity="0.8" font-family="system-ui,monospace" font-weight="700" letter-spacing="0.1em">NIRS</text>
+  <path d="M44,210 C80,210 100,196 130,192 C160,188 180,186 210,186
+           C240,186 265,188 295,192 C325,196 345,208 375,210 C395,210 420,206 452,204"
+        fill="none" stroke="#2a7fb8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M44,214 C80,214 100,228 130,232 C160,236 180,238 210,238
+           C240,238 265,236 295,232 C325,228 345,216 375,214 C395,214 420,218 452,220"
+        fill="none" stroke="#1a5c8a" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="6,4"/>
 
   <!-- BP readout badge -->
-  <g transform="translate(295,245)">
-    <rect width="110" height="34" rx="8" fill="#14395c" fill-opacity="0.08" stroke="#2a7fb8" stroke-width="1.2"/>
-    <text x="12" y="14" font-size="9" fill="#14395c" fill-opacity="0.6" font-family="system-ui,sans-serif" font-weight="600">CUFFLESS BP</text>
-    <text x="12" y="26" font-size="11" fill="#14395c" font-family="system-ui,sans-serif" font-weight="700">120 / 78 mmHg</text>
-  </g>
+  <rect x="330" y="195" width="112" height="44" rx="7" fill="#0d2235" stroke="#2a7fb8" stroke-width="1"/>
+  <text x="386" y="213" text-anchor="middle" font-size="9.5" fill="#5cb8f0" fill-opacity="0.7" font-family="system-ui,monospace" letter-spacing="0.1em">CUFFLESS BP</text>
+  <text x="386" y="232" text-anchor="middle" font-size="15" fill="white" font-family="system-ui,monospace" font-weight="700">118 / 76</text>
 
-  <!-- Label bottom -->
-  <text x="240" y="286" text-anchor="middle" font-size="10.5" fill="#14395c" fill-opacity="0.7"
-        font-family="system-ui,sans-serif" font-weight="600" letter-spacing="0.1em">WEARABLE · CONTINUOUS · NONINVASIVE</text>
-
-  <defs>
-    <marker id="arr3" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
-      <path d="M0,0 L5,2.5 L0,5Z" fill="#14395c" fill-opacity="0.4"/>
-    </marker>
-  </defs>
+  <!-- HR badge -->
+  <rect x="330" y="38" width="112" height="40" rx="7" fill="#0d2235" stroke="#5cb8f0" stroke-width="1"/>
+  <text x="386" y="54" text-anchor="middle" font-size="9.5" fill="#5cb8f0" fill-opacity="0.7" font-family="system-ui,monospace" letter-spacing="0.1em">HEART RATE</text>
+  <text x="386" y="74" text-anchor="middle" font-size="15" fill="white" font-family="system-ui,monospace" font-weight="700">72 bpm</text>
 </svg>
