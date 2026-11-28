@@ -35,7 +35,9 @@
         <p>${esc(r.body)}</p>
         <ul class="tags">${r.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
       </div>
-      ${r.fig ? `<figure class="rfig"><img src="${r.fig}" alt="${esc(r.title)}" loading="lazy"></figure>` : ''}
+      ${r.figs && r.figs.length
+        ? `<div class="rfig-gallery">${r.figs.map(fi=>`<figure class="rfig-card"><a href="https://doi.org/${esc(fi.doi)}" target="_blank" rel="noopener"><img src="${esc(fi.src)}" alt="${esc(fi.label)}" loading="lazy"><figcaption>${esc(fi.label)}&nbsp;↗</figcaption></a></figure>`).join('')}</div>`
+        : r.fig ? `<figure class="rfig"><img src="${r.fig}" alt="${esc(r.title)}" loading="lazy"></figure>` : ''}
     </div>`).join('');
 
   /* ---------------- funding ---------------- */

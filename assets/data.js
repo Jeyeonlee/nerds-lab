@@ -27,6 +27,10 @@ const SITE = {
 const RESEARCH = [
   {
     id: "neuro-ai", fig: "assets/img/research/neuro-ai.svg",
+    figs: [
+      { src: "assets/img/pubs/brain-age.webp",    label: "Lee J et al., Nat Aging 2022",  doi: "10.1038/s43587-022-00219-7" },
+      { src: "assets/img/pubs/tau-from-fdg.webp", label: "Lee J et al., Brain 2024",      doi: "10.1093/brain/awad346" }
+    ],
     num: "01",
     title: "Neurodegenerative Disease AI",
     lead: "Developing AI-driven biomarkers for early diagnosis, subtype stratification, and copathology detection in neurodegenerative disease.",
@@ -40,6 +44,10 @@ const RESEARCH = [
   },
   {
     id: "brain-body", fig: "assets/img/research/brain-body.svg",
+    figs: [
+      { src: "assets/img/pubs/nrem-csf.webp",        label: "Lee J et al., Alzheimer\'s & Dementia 2024", doi: "10.1002/alz.093200" },
+      { src: "assets/img/pubs/tavns-baroreflex.webp", label: "Lee G & Lee J, Sci Rep 2026",               doi: "10.1038/s41598-026-75522-z" }
+    ],
     title: "Brain–Body Physiology & Autonomic Nervous System",
     num: "02",
     lead: "Studying glymphatic dynamics using multimodal sleep data, and developing methods to modulate glymphatic clearance and autonomic function.",
@@ -54,6 +62,10 @@ const RESEARCH = [
   },
   {
     id: "wearable-health", fig: "assets/img/research/wearable-health.svg",
+    figs: [
+      { src: "assets/img/pubs/insightsleepnet.webp",    label: "Nam B & Lee J, BMC Med Inform 2024", doi: "10.1186/s12911-024-02437-y" },
+      { src: "assets/img/pubs/ppg-bp-explainable.webp", label: "Yi MK & Lee J, IEEE Access 2026",   doi: "10.1109/ACCESS.2026.3658724" }
+    ],
     num: "03",
     title: "Wearable Signals & Digital Health",
     lead: "Building digital health solutions from continuous biosignals — ECG, PPG, and beyond — for clinical and real-world monitoring.",
