@@ -7,11 +7,11 @@
 const SITE = {
   labName: "NERDs Lab",
   labFull: "Neural Data Science Lab",
-  tagline: "Decoding the brain with neural data and AI",
+  tagline: "From brain images to bedside signals — building AI biomarkers that work in the clinic.",
   intro:
-    "We study the brain with a wide array of neural and physiological data — from PET and MRI to signals recorded " +
-    "continuously at the bedside. Our goal is to understand the nervous system and to build clinical decision support " +
-    "tools driven by AI-based biomarkers.",
+    "We combine neuroimaging, physiological signal processing, and machine learning to understand neurodegenerative " +
+    "disease and to build clinical decision-support tools that can be deployed continuously — in the scanner, " +
+    "at the bedside, and on the wrist.",
   affiliation: "Department of Biomedical Engineering, College of Medicine, Hanyang University",
   contact: {
     address:
@@ -27,58 +27,56 @@ const SITE = {
 /* ---------------- Research ---------------- */
 const RESEARCH = [
   {
-    id: "imaging-ai",
+    id: "neuro-ai",
     num: "01",
-    title: "Neuroimaging AI & Imaging Biomarkers",
-    lead: "Turning brain images into biomarkers a clinician can act on.",
+    title: "Neurodegenerative Disease AI",
+    lead: "PET, MRI, and SPECT turned into actionable biomarkers for Alzheimer\'s, Parkinson\'s, and Lewy body disease.",
     body:
-      "We build deep learning and latent-space models for MRI, FDG-PET, tau PET and amyloid PET — synthesizing one modality from " +
-      "another, predicting brain age, detecting the earliest reliable change in serial scans, and mapping the macro-scale anatomy of " +
-      "neurodegenerative syndromes. The work spans Alzheimer's disease, Parkinson's disease and atypical parkinsonian syndromes, and " +
-      "is developed alongside neuropathology and fluid biomarkers so that model outputs stay interpretable in the clinic.",
-    tags: ["Deep learning", "Tau / amyloid PET", "Brain age", "AD & PD phenotyping"],
-    img: "assets/img/research/theme-imaging-ai.svg",
-    alt: "Abstract illustration: imaging voxels feeding a neural network that outputs a biomarker"
+      "We develop deep learning and latent-space models that extract disease signals from multimodal neuroimaging — " +
+      "tau PET, amyloid PET, FDG-PET, dopamine SPECT, and structural MRI. Our models track spatiotemporal " +
+      "progression of dopamine depletion and cerebral hypoperfusion across PD subtypes, synthesize missing " +
+      "modalities, and predict conversion to dementia. All work is developed in close collaboration with " +
+      "clinical neurologists so that model outputs stay interpretable and actionable at the point of care.",
+    tags: ["Tau / amyloid PET", "FDG-PET", "Dopamine SPECT", "PD · AD · LBD phenotyping", "Disease progression modeling"]
   },
   {
-    id: "fluid",
+    id: "brain-body",
+    title: "Brain–Body Physiology & Autonomic Nervous System",
     num: "02",
-    title: "Brain–Body & Glymphatic Dynamics",
-    lead: "How the body's rhythms — breathing, heartbeat, sleep — move fluid through the brain.",
+    lead: "How the heart, lungs, and sleep drive fluid dynamics, clearance, and autonomic regulation in the brain.",
     body:
-      "The glymphatic system clears waste from the brain and is a promising target in neurodegenerative disease. Using real-time " +
-      "phase-contrast MRI, fast rsfMRI and overnight sleep recordings, we quantify how respiratory patterns and sleep depth drive " +
-      "cerebrospinal fluid circulation — and how that coupling shows up in the global fMRI signal. Understanding these drivers is a " +
-      "prerequisite for any attempt to enhance clearance therapeutically.",
-    tags: ["CSF flow", "Real-time MRI", "Sleep", "Cardiorespiratory coupling"],
-    img: "assets/img/research/theme-fluid.svg",
-    alt: "Abstract illustration: fluid channels circulating through a brain with a respiratory waveform"
+      "The glymphatic system clears metabolic waste from the brain during sleep, and autonomic balance shapes " +
+      "both short-term cardiovascular function and long-term neurodegeneration risk. We use real-time " +
+      "phase-contrast MRI, rsfMRI, and overnight polysomnography to quantify how respiration and sleep depth " +
+      "drive cerebrospinal fluid circulation. In parallel, we study autonomic modulation through transcutaneous " +
+      "vagus nerve stimulation (taVNS), head-up tilt testing, and HRV analysis — asking when and how " +
+      "stimulation can restore baroreflex sensitivity.",
+    tags: ["CSF / glymphatic flow", "Sleep & respiration", "taVNS", "Baroreflex & HRV", "Real-time MRI"]
   },
   {
-    id: "signals",
+    id: "wearable-health",
     num: "03",
-    title: "Digital Healthcare",
-    lead: "Continuously measured physiological signals, turned into care at the bedside and beyond.",
+    title: "Wearable Signals & Digital Health",
+    lead: "Continuous, noninvasive physiological signals — from PPG and ECG to NIRS — reimagined as clinical tools.",
     body:
-      "We develop interpretable, uncertainty-aware models for physiological signals that can be recorded continuously and " +
-      "noninvasively — ECG, PPG, EDA and NIRS. Applications include noninvasive detection of acute hyperglycemia, autonomic stress " +
-      "reactivity, sleep staging from wearables, and estimating cerebral blood flow in cardiac arrest patients. In every case the " +
-      "endpoint is a decision a clinician actually has to make.",
-    tags: ["ECG / PPG / NIRS", "Wearables", "Interpretable ML", "Bedside monitoring"],
-    img: "assets/img/research/theme-signals.svg",
-    alt: "Abstract illustration: ECG, PPG and NIRS traces converging into a digital healthcare output"
+      "We build robust, interpretable models for signals that can be recorded continuously and unobtrusively. " +
+      "Current projects include cuffless blood pressure estimation from PPG with personalized topological " +
+      "priors, noninvasive hyperglycemia detection from wearable ECG, sleep staging from photoplethysmography, " +
+      "and cerebral blood flow estimation from NIRS in cardiac arrest patients. In each case the endpoint is " +
+      "a decision a clinician actually has to make — not just a benchmark metric.",
+    tags: ["PPG · ECG · NIRS", "Cuffless blood pressure", "Wearable monitoring", "Interpretable ML", "Bedside & ICU"]
   }
 ];
 
-/* ---------------- People ---------------- */
+/* ---------------- People/* ---------------- People ---------------- */
 const PI = {
   name: "Jeyeon Lee, PhD",
   role: "Principal Investigator",
   title: "Associate Professor, Department of Biomedical Engineering, College of Medicine, Hanyang University",
   photo: "assets/img/people/pi.webp",
   bio: [
-    "Jeyeon Lee received his PhD in Biomedical Engineering in 2017 and went on to the Mayo Clinic, where he served as a postdoctoral fellow and then assistant professor from 2017 to 2023 before joining Hanyang University.",
-    "His research centers on developing digital healthcare systems that work as clinical decision support tools, particularly using neuroimaging and electrophysiology data."
+    "Jeyeon Lee received his PhD in Biomedical Engineering in 2017 from Hanyang University and joined the Mayo Clinic as a postdoctoral fellow, later becoming an assistant professor there (2017–2023) before returning to Hanyang University.",
+    "His research spans three interconnected areas: AI-driven biomarker development for neurodegenerative diseases using PET and MRI; brain–body physiology including glymphatic dynamics and autonomic regulation; and wearable signal processing for continuous, noninvasive monitoring. The common thread is translating complex physiological data into clinical decisions."
   ],
   links: [
     { label: "Google Scholar", href: "https://scholar.google.com/citations?user=FG4ZUsQAAAAJ&hl=en" },
