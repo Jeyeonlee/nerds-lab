@@ -116,8 +116,12 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
 .card .cnum{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent);margin-bottom:8px}
 
 /* ---------- research ---------- */
-.rblock{margin-bottom:56px}
+.rblock{display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:center;margin-bottom:72px}
 .rblock:last-child{margin-bottom:0}
+.rblock:nth-child(even){grid-template-columns:380px 1fr}
+.rblock:nth-child(even) .rtext{order:2}
+.rfig{border-radius:10px;overflow:hidden;background:#f4f8fc}
+.rfig img{width:100%;display:block}
 
 .rnum{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.18em;margin-bottom:12px}
 .rblock h3{font-size:27px;margin-bottom:10px}
@@ -257,6 +261,9 @@ footer a{color:#b9c8d6}
 @media(max-width:900px){
 
 
+  .rblock,.rblock:nth-child(even){grid-template-columns:1fr;gap:32px}
+  .rblock:nth-child(even) .rtext{order:0}
+  .rfig{max-width:460px}
   .grid-people{grid-template-columns:repeat(3,1fr)}
   .cgrid{grid-template-columns:1fr;gap:34px}
   .gal{grid-template-columns:repeat(3,1fr)}
@@ -371,10 +378,7 @@ footer a{color:#b9c8d6}
   <div class="phead"><div class="wrap">
     <div class="eyebrow">Research</div>
     <h1>What we work on</h1>
-    <p>We approach the brain from three angles: decoding neurodegenerative disease through PET and MRI,
-       understanding how the body's rhythms govern brain physiology, and building wearable tools that
-       monitor health continuously. In each area the goal is the same — turning complex data into
-       decisions that matter in the clinic.</p>
+    <p>Work in the lab spans neuroimaging AI for neurodegenerative disease, brain–body physiology, and wearable signal processing.</p>
   </div></div>
   <div class="pbody"><div class="wrap">
     <div id="researchBlocks"></div>

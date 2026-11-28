@@ -35,7 +35,7 @@
         <p>${esc(r.body)}</p>
         <ul class="tags">${r.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
       </div>
-
+      ${r.img ? `<figure class="rfig"><img src="${r.img}" alt="${esc(r.title)}" loading="lazy"></figure>` : ''}
     </div>`).join('');
 
   /* ---------------- funding ---------------- */

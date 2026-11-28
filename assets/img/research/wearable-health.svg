@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" fill="#f4f8fc"/>
+
+  <!-- Wristband device (center-left) -->
+  <g transform="translate(80,80)">
+    <!-- Wrist shape -->
+    <rect x="20" y="55" width="100" height="130" rx="30" fill="#ddedf7" stroke="#14395c" stroke-width="2"/>
+    <!-- Watch body -->
+    <rect x="10" y="70" width="120" height="100" rx="14" fill="#14395c"/>
+    <rect x="16" y="76" width="108" height="88" rx="10" fill="#1e5278"/>
+    <!-- Screen display lines (signal preview) -->
+    <path d="M22 108 L35 108 L40 92 L46 124 L52 88 L58 124 L64 108 L80 108 L85 96 L90 118 L95 108 L118 108"
+          fill="none" stroke="#5cb8f0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Small dots on screen (data points) -->
+    <circle cx="40" cy="92" r="2.5" fill="#5cb8f0"/>
+    <circle cx="52" cy="88" r="2.5" fill="#5cb8f0"/>
+    <circle cx="85" cy="96" r="2.5" fill="#5cb8f0"/>
+    <!-- Wireless signal indicator -->
+    <path d="M97 82 Q105 76 113 82" fill="none" stroke="#5cb8f0" stroke-width="1.8"/>
+    <path d="M100 85 Q105 80 110 85" fill="none" stroke="#5cb8f0" stroke-width="1.5"/>
+    <circle cx="105" cy="88" r="2" fill="#5cb8f0"/>
+    <!-- Sensor LEDs on bottom -->
+    <circle cx="55" cy="168" r="5" fill="#2a7fb8" fill-opacity="0.8"/>
+    <circle cx="85" cy="168" r="5" fill="#2a7fb8" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Signal traces (right side) -->
+  <g transform="translate(248,45)">
+    <!-- PPG label & trace -->
+    <text x="0" y="0" font-size="10" fill="#14395c" fill-opacity="0.65" font-family="system-ui,sans-serif"
+          font-weight="700" letter-spacing="0.08em">PPG</text>
+    <line x1="0" y1="30" x2="210" y2="30" stroke="#e8f1f8" stroke-width="1"/>
+    <path d="M0 20 C15 20 18 20 22 8 C26 -4 30 36 34 20 C48 20 65 20 69 8 C73 -4 77 36 81 20 C95 20 115 20 119 8 C123 -4 127 36 131 20 C145 20 160 20 164 8 C168 -4 172 36 176 20 C190 20 210 20 210 20"
+          fill="none" stroke="#2a7fb8" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- ECG label & trace -->
+    <g transform="translate(0,65)">
+      <text x="0" y="0" font-size="10" fill="#14395c" fill-opacity="0.65" font-family="system-ui,sans-serif"
+            font-weight="700" letter-spacing="0.08em">ECG</text>
+      <line x1="0" y1="30" x2="210" y2="30" stroke="#e8f1f8" stroke-width="1"/>
+      <path d="M0 30 L30 30 L35 30 L38 20 L41 42 L44 10 L47 48 L50 25 L54 30 L84 30 L89 30 L92 20 L95 42 L98 10 L101 48 L104 25 L108 30 L140 30 L145 30 L148 20 L151 42 L154 10 L157 48 L160 25 L164 30 L210 30"
+            fill="none" stroke="#2a7fb8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- NIRS label & trace -->
+    <g transform="translate(0,130)">
+      <text x="0" y="0" font-size="10" fill="#14395c" fill-opacity="0.65" font-family="system-ui,sans-serif"
+            font-weight="700" letter-spacing="0.08em">NIRS</text>
+      <line x1="0" y1="30" x2="210" y2="30" stroke="#e8f1f8" stroke-width="1"/>
+      <path d="M0 30 C20 30 30 28 50 22 C70 16 80 14 100 14 C120 14 130 16 150 22 C170 28 180 30 210 30"
+            fill="none" stroke="#2a7fb8" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M0 32 C20 32 30 34 50 40 C70 46 80 48 100 48 C120 48 130 46 150 40 C170 34 180 32 210 32"
+            fill="none" stroke="#8bb8d9" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,3"/>
+    </g>
+  </g>
+
+  <!-- Arrow from device to traces -->
+  <path d="M210 150 L242 150" fill="none" stroke="#14395c" stroke-width="1.5" stroke-opacity="0.4" marker-end="url(#arr3)"/>
+
+  <!-- BP readout badge -->
+  <g transform="translate(295,245)">
+    <rect width="110" height="34" rx="8" fill="#14395c" fill-opacity="0.08" stroke="#2a7fb8" stroke-width="1.2"/>
+    <text x="12" y="14" font-size="9" fill="#14395c" fill-opacity="0.6" font-family="system-ui,sans-serif" font-weight="600">CUFFLESS BP</text>
+    <text x="12" y="26" font-size="11" fill="#14395c" font-family="system-ui,sans-serif" font-weight="700">120 / 78 mmHg</text>
+  </g>
+
+  <!-- Label bottom -->
+  <text x="240" y="286" text-anchor="middle" font-size="10.5" fill="#14395c" fill-opacity="0.7"
+        font-family="system-ui,sans-serif" font-weight="600" letter-spacing="0.1em">WEARABLE · CONTINUOUS · NONINVASIVE</text>
+
+  <defs>
+    <marker id="arr3" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto">
+      <path d="M0,0 L5,2.5 L0,5Z" fill="#14395c" fill-opacity="0.4"/>
+    </marker>
+  </defs>
+</svg>

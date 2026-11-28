@@ -26,7 +26,7 @@ const SITE = {
 /* ---------------- Research ---------------- */
 const RESEARCH = [
   {
-    id: "neuro-ai",
+    id: "neuro-ai", img: "assets/img/research/neuro-ai.svg",
     num: "01",
     title: "Neurodegenerative Disease AI",
     lead: "PET, MRI, and SPECT turned into actionable biomarkers for Alzheimer\'s, Parkinson\'s, and Lewy body disease.",
@@ -39,7 +39,7 @@ const RESEARCH = [
     tags: ["Tau / amyloid PET", "FDG-PET", "Dopamine SPECT", "PD · AD · LBD phenotyping", "Disease progression modeling"]
   },
   {
-    id: "brain-body",
+    id: "brain-body", img: "assets/img/research/brain-body.svg",
     title: "Brain–Body Physiology & Autonomic Nervous System",
     num: "02",
     lead: "How the heart, lungs, and sleep drive fluid dynamics, clearance, and autonomic regulation in the brain.",
@@ -53,7 +53,7 @@ const RESEARCH = [
     tags: ["CSF / glymphatic flow", "Sleep & respiration", "taVNS", "Baroreflex & HRV", "Real-time MRI"]
   },
   {
-    id: "wearable-health",
+    id: "wearable-health", img: "assets/img/research/wearable-health.svg",
     num: "03",
     title: "Wearable Signals & Digital Health",
     lead: "Continuous, noninvasive physiological signals — from PPG and ECG to NIRS — reimagined as clinical tools.",

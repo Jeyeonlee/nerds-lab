@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+  <rect width="480" height="300" fill="#f4f8fc"/>
+
+  <!-- Brain silhouette (lateral profile) -->
+  <g transform="translate(80,20)">
+    <path d="M120 10 C165 8 210 25 230 60 C250 90 255 120 245 148
+             C235 175 225 185 215 195 C200 208 185 215 170 215
+             C155 215 140 210 128 200 C110 188 95 170 88 155
+             C80 138 78 118 82 98 C88 72 100 45 120 10Z"
+          fill="#ddedf7" stroke="#14395c" stroke-width="2"/>
+    <!-- Sulci lines -->
+    <path d="M120 10 C115 40 108 65 105 90 C102 110 108 130 120 148"
+          fill="none" stroke="#14395c" stroke-width="1.2" stroke-opacity="0.5"/>
+    <path d="M165 8 C160 30 158 55 162 80 C166 102 175 118 180 138"
+          fill="none" stroke="#14395c" stroke-width="1.2" stroke-opacity="0.5"/>
+    <path d="M200 20 C198 48 200 75 205 100 C210 125 218 145 215 170"
+          fill="none" stroke="#14395c" stroke-width="1.2" stroke-opacity="0.5"/>
+
+    <!-- PET hotspot regions -->
+    <!-- Frontal lobe (amyloid) -->
+    <ellipse cx="145" cy="45" rx="38" ry="28" fill="#2a7fb8" fill-opacity="0.22"/>
+    <ellipse cx="145" cy="45" rx="20" ry="15" fill="#2a7fb8" fill-opacity="0.38"/>
+    <circle cx="145" cy="45" r="7" fill="#14395c" fill-opacity="0.55"/>
+
+    <!-- Parietal (tau) -->
+    <ellipse cx="210" cy="90" rx="30" ry="24" fill="#2a7fb8" fill-opacity="0.22"/>
+    <ellipse cx="210" cy="90" rx="16" ry="13" fill="#2a7fb8" fill-opacity="0.38"/>
+    <circle cx="210" cy="90" r="6" fill="#14395c" fill-opacity="0.5"/>
+
+    <!-- Temporal (dopamine) -->
+    <ellipse cx="115" cy="155" rx="28" ry="20" fill="#2a7fb8" fill-opacity="0.22"/>
+    <ellipse cx="115" cy="155" rx="14" ry="10" fill="#2a7fb8" fill-opacity="0.38"/>
+    <circle cx="115" cy="155" r="5" fill="#14395c" fill-opacity="0.5"/>
+
+    <!-- Connecting network lines -->
+    <line x1="145" y1="45" x2="210" y2="90" stroke="#2a7fb8" stroke-width="1.2" stroke-opacity="0.5" stroke-dasharray="4,3"/>
+    <line x1="210" y1="90" x2="115" y2="155" stroke="#2a7fb8" stroke-width="1.2" stroke-opacity="0.5" stroke-dasharray="4,3"/>
+    <line x1="145" y1="45" x2="115" y2="155" stroke="#2a7fb8" stroke-width="1" stroke-opacity="0.3" stroke-dasharray="4,3"/>
+  </g>
+
+  <!-- Right side: AI/model processing diagram -->
+  <g transform="translate(295,55)">
+    <!-- Input nodes -->
+    <circle cx="0" cy="30" r="9" fill="#e8f1f8" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="0" cy="65" r="9" fill="#e8f1f8" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="0" cy="100" r="9" fill="#e8f1f8" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="0" cy="135" r="9" fill="#e8f1f8" stroke="#2a7fb8" stroke-width="1.8"/>
+
+    <!-- Hidden layer 1 -->
+    <circle cx="62" cy="20" r="9" fill="#c0d9ed" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="62" cy="52" r="9" fill="#c0d9ed" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="62" cy="84" r="9" fill="#c0d9ed" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="62" cy="116" r="9" fill="#c0d9ed" stroke="#2a7fb8" stroke-width="1.8"/>
+    <circle cx="62" cy="148" r="9" fill="#c0d9ed" stroke="#2a7fb8" stroke-width="1.8"/>
+
+    <!-- Hidden layer 2 -->
+    <circle cx="124" cy="36" r="9" fill="#8bb8d9" stroke="#14395c" stroke-width="1.8"/>
+    <circle cx="124" cy="76" r="9" fill="#8bb8d9" stroke="#14395c" stroke-width="1.8"/>
+    <circle cx="124" cy="116" r="9" fill="#8bb8d9" stroke="#14395c" stroke-width="1.8"/>
+
+    <!-- Output node -->
+    <circle cx="174" cy="76" r="12" fill="#14395c" stroke="#14395c" stroke-width="2"/>
+
+    <!-- Connections input→h1 -->
+    <g stroke="#2a7fb8" stroke-width="0.8" stroke-opacity="0.3">
+      <line x1="9" y1="30" x2="53" y2="20"/><line x1="9" y1="30" x2="53" y2="52"/>
+      <line x1="9" y1="65" x2="53" y2="52"/><line x1="9" y1="65" x2="53" y2="84"/>
+      <line x1="9" y1="100" x2="53" y2="84"/><line x1="9" y1="100" x2="53" y2="116"/>
+      <line x1="9" y1="135" x2="53" y2="116"/><line x1="9" y1="135" x2="53" y2="148"/>
+    </g>
+    <!-- h1→h2 -->
+    <g stroke="#2a7fb8" stroke-width="0.9" stroke-opacity="0.35">
+      <line x1="71" y1="20" x2="115" y2="36"/><line x1="71" y1="52" x2="115" y2="36"/>
+      <line x1="71" y1="52" x2="115" y2="76"/><line x1="71" y1="84" x2="115" y2="76"/>
+      <line x1="71" y1="84" x2="115" y2="116"/><line x1="71" y1="116" x2="115" y2="116"/>
+      <line x1="71" y1="148" x2="115" y2="116"/>
+    </g>
+    <!-- h2→output -->
+    <g stroke="#14395c" stroke-width="1.2" stroke-opacity="0.55">
+      <line x1="133" y1="36" x2="162" y2="76"/>
+      <line x1="133" y1="76" x2="162" y2="76"/>
+      <line x1="133" y1="116" x2="162" y2="76"/>
+    </g>
+  </g>
+
+  <!-- Labels -->
+  <text x="176" y="262" text-anchor="middle" font-size="10.5" fill="#14395c" fill-opacity="0.7"
+        font-family="system-ui,sans-serif" font-weight="600" letter-spacing="0.1em">PET · MRI · SPECT</text>
+  <text x="373" y="262" text-anchor="middle" font-size="10.5" fill="#14395c" fill-opacity="0.7"
+        font-family="system-ui,sans-serif" font-weight="600" letter-spacing="0.1em">DEEP LEARNING MODEL</text>
+  <!-- Arrow -->
+  <line x1="258" y1="148" x2="290" y2="148" stroke="#14395c" stroke-width="1.5" stroke-opacity="0.4" marker-end="url(#arr)"/>
+  <defs>
+    <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6Z" fill="#14395c" fill-opacity="0.4"/>
+    </marker>
+  </defs>
+</svg>
