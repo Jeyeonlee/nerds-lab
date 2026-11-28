@@ -139,7 +139,7 @@
       const tag = href ? 'a' : 'div';
       const attrs = href ? ` href="${href}" target="_blank" rel="noopener"` : '';
       html += `<${tag} class="pub"${attrs}>
-        ${thumb(p)}
+
         <div>
           <span class="t">${esc(p.t)}</span>
           <span class="a">${authors(p)}</span>
