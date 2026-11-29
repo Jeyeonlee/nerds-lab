@@ -26,11 +26,8 @@ const SITE = {
 /* ---------------- Research ---------------- */
 const RESEARCH = [
   {
-    id: "neuro-ai", fig: "assets/img/research/neuro-ai.svg",
-    figs: [
-      { src: "assets/img/pubs/brain-age.webp",    label: "Lee J et al., Nat Aging 2022",  doi: "10.1038/s43587-022-00219-7" },
-      { src: "assets/img/pubs/tau-from-fdg.webp", label: "Lee J et al., Brain 2024",      doi: "10.1093/brain/awad346" }
-    ],
+    id: "neuro-ai", fig: "assets/img/research/neuro-ai-diagram.svg",
+    wide: true,
     num: "01",
     title: "Neurodegenerative Disease AI",
     lead: "Developing AI-driven biomarkers for early diagnosis, subtype stratification, and copathology detection in neurodegenerative disease.",

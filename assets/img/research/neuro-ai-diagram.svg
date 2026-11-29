@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340"
+  font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,1.5 L8,5 L0,8.5Z" fill="#8aaec9"/>
+  </marker>
+  <marker id="arrDk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+    <path d="M0,1.5 L8,5 L0,8.5Z" fill="#2a7fb8"/>
+  </marker>
+  <radialGradient id="petGrad" cx="50%" cy="40%" r="55%">
+    <stop offset="0%" stop-color="#e63946" stop-opacity="0.85"/>
+    <stop offset="40%" stop-color="#e76f51" stop-opacity="0.65"/>
+    <stop offset="80%" stop-color="#f4a261" stop-opacity="0.40"/>
+    <stop offset="100%" stop-color="#fff8f0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="aiGlow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#2a7fb8" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#2a7fb8" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<!-- BG -->
+<rect width="820" height="340" fill="#f8fafc" rx="10"/>
+
+<!-- Section dividers -->
+<line x1="222" y1="16" x2="222" y2="324" stroke="#c5d8ea" stroke-width="1" stroke-dasharray="5,3"/>
+<line x1="598" y1="16" x2="598" y2="324" stroke="#c5d8ea" stroke-width="1" stroke-dasharray="5,3"/>
+
+<!-- ============= SECTION HEADERS ============= -->
+<text x="111" y="30" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#5a7a96">MULTIMODAL INPUTS</text>
+<text x="410" y="30" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#5a7a96">AI-BASED ANALYSIS</text>
+<text x="709" y="30" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.2" fill="#5a7a96">DIAGNOSTIC BIOMARKERS</text>
+
+<!-- ============= SECTION 1: INPUTS ============= -->
+
+<!-- BRAIN PATH reusable shape macro (centered ~42,42, radius ~42,42) -->
+<!-- MRI BRAIN (upper left) -->
+<g transform="translate(18,44)">
+  <path d="M42,2 C62,-1 80,10 83,28 C87,47 78,67 60,76 C44,84 22,80 10,67 C-2,53 2,30 16,17 C24,8 32,5 42,2Z"
+        fill="#edf3fb" stroke="#6b9ec8" stroke-width="1.5"/>
+  <!-- White matter suggestion -->
+  <ellipse cx="42" cy="42" rx="23" ry="27" fill="#f5f8fd" stroke="#a2c0d8" stroke-width="0.7"/>
+  <!-- Gyri lines -->
+  <path d="M18,28 C28,20 40,22 50,28 C58,33 66,32 74,28" fill="none" stroke="#8ab2cc" stroke-width="1.1"/>
+  <path d="M14,45 C26,37 40,39 50,45 C58,51 66,49 74,45" fill="none" stroke="#8ab2cc" stroke-width="1.1"/>
+  <path d="M18,61 C28,53 40,55 52,61" fill="none" stroke="#8ab2cc" stroke-width="1.1"/>
+  <!-- Corpus callosum arc -->
+  <path d="M26,42 Q42,35 58,42" fill="none" stroke="#6b9ec8" stroke-width="1.3"/>
+  <!-- Brain stem -->
+  <line x1="40" y1="76" x2="40" y2="88" stroke="#6b9ec8" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="40" cy="92" rx="9" ry="5.5" fill="#edf3fb" stroke="#6b9ec8" stroke-width="1.2"/>
+  <text x="42" y="108" text-anchor="middle" font-size="9.5" font-weight="600" fill="#3d6080">MRI · fMRI</text>
+</g>
+
+<!-- PET BRAIN (upper right of col 1) -->
+<g transform="translate(120,44)">
+  <path d="M42,2 C62,-1 80,10 83,28 C87,47 78,67 60,76 C44,84 22,80 10,67 C-2,53 2,30 16,17 C24,8 32,5 42,2Z"
+        fill="#fff8f0" stroke="#d4845a" stroke-width="1.5"/>
+  <!-- PET heatmap -->
+  <clipPath id="brainClip">
+    <path d="M42,2 C62,-1 80,10 83,28 C87,47 78,67 60,76 C44,84 22,80 10,67 C-2,53 2,30 16,17 C24,8 32,5 42,2Z"/>
+  </clipPath>
+  <ellipse cx="42" cy="38" rx="38" ry="40" fill="url(#petGrad)" clip-path="url(#brainClip)"/>
+  <!-- Brain outline on top -->
+  <path d="M42,2 C62,-1 80,10 83,28 C87,47 78,67 60,76 C44,84 22,80 10,67 C-2,53 2,30 16,17 C24,8 32,5 42,2Z"
+        fill="none" stroke="#d4845a" stroke-width="1.5"/>
+  <!-- Brain stem -->
+  <line x1="40" y1="76" x2="40" y2="88" stroke="#d4845a" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="40" cy="92" rx="9" ry="5.5" fill="#fff8f0" stroke="#d4845a" stroke-width="1.2"/>
+  <text x="42" y="108" text-anchor="middle" font-size="9.5" font-weight="600" fill="#3d6080">PET · CT</text>
+</g>
+
+<!-- PLUS separator -->
+<text x="111" y="167" text-anchor="middle" font-size="22" font-weight="300" fill="#a0bcd4">+</text>
+
+<!-- EEG WAVEFORM (lower left) -->
+<g transform="translate(18,178)">
+  <rect x="0" y="0" width="84" height="68" rx="6" fill="#edf3fb" stroke="#6b9ec8" stroke-width="1"/>
+  <!-- EEG spikes ch1 -->
+  <path d="M6,18 L12,18 L15,8 L18,28 L21,10 L24,27 L27,16 L32,16 L35,22 L38,13 L41,24 L44,16 L50,16 L53,8 L56,28 L59,16 L64,16 L68,22 L72,16 L78,16"
+        fill="none" stroke="#2a7fb8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Slower wave ch2 -->
+  <path d="M6,40 Q18,31 30,40 Q42,49 54,40 Q66,31 78,40"
+        fill="none" stroke="#6b9ec8" stroke-width="1.3"/>
+  <!-- Even slower ch3 -->
+  <path d="M6,56 Q24,50 42,56 Q60,62 78,56"
+        fill="none" stroke="#8ab2d8" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="42" y="84" text-anchor="middle" font-size="9.5" font-weight="600" fill="#3d6080">EEG</text>
+</g>
+
+<!-- fNIRS (lower right) -->
+<g transform="translate(120,178)">
+  <rect x="0" y="0" width="84" height="68" rx="6" fill="#edf3fb" stroke="#6b9ec8" stroke-width="1"/>
+  <!-- Head silhouette -->
+  <ellipse cx="42" cy="30" rx="22" ry="26" fill="#d8eaf8" stroke="#6b9ec8" stroke-width="1"/>
+  <!-- Emitter (yellow) -->
+  <circle cx="18" cy="20" r="5" fill="#f9c842" stroke="#d4a800" stroke-width="0.8"/>
+  <!-- Light path into head -->
+  <line x1="22" y1="23" x2="36" y2="34" stroke="#f9c842" stroke-width="1.3" opacity="0.8" stroke-linecap="round"/>
+  <line x1="23" y1="25" x2="35" y2="40" stroke="#f9c842" stroke-width="1.1" opacity="0.5" stroke-linecap="round"/>
+  <!-- Detector (blue) -->
+  <circle cx="66" cy="20" r="5" fill="#2a7fb8" stroke="#1a5888" stroke-width="0.8"/>
+  <!-- Return path -->
+  <line x1="50" y1="34" x2="62" y2="22" stroke="#2a7fb8" stroke-width="1.3" opacity="0.7" stroke-linecap="round"/>
+  <!-- Activity region -->
+  <ellipse cx="42" cy="38" rx="11" ry="9" fill="#2a7fb8" opacity="0.18"/>
+  <ellipse cx="42" cy="38" rx="6" ry="5" fill="#2a7fb8" opacity="0.28"/>
+  <text x="42" y="84" text-anchor="middle" font-size="9.5" font-weight="600" fill="#3d6080">fNIRS</text>
+</g>
+
+<!-- Arrows Section1 → Section2 -->
+<line x1="210" y1="118" x2="236" y2="118" stroke="#8aaec9" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="210" y1="215" x2="236" y2="215" stroke="#8aaec9" stroke-width="1.8" marker-end="url(#arr)"/>
+<!-- Connect lines to merge -->
+<line x1="210" y1="118" x2="210" y2="215" stroke="#c5d8ea" stroke-width="1"/>
+
+<!-- ============= SECTION 2: AI ANALYSIS ============= -->
+
+<!-- Glow circle behind AI brain -->
+<circle cx="410" cy="176" r="78" fill="url(#aiGlow)"/>
+
+<!-- AI Brain (central) - same path as MRI brain but larger & blue -->
+<g transform="translate(362,100)">
+  <path d="M46,3 C68,-2 90,12 94,33 C98,54 88,76 70,86 C52,96 28,92 12,78 C-4,62 0,36 16,20 C26,10 36,6 46,3Z"
+        fill="#e8f1f8" stroke="#2a7fb8" stroke-width="2"/>
+  <!-- Neural network pattern inside -->
+  <!-- Nodes -->
+  <circle cx="30" cy="45" r="4.5" fill="#2a7fb8"/>
+  <circle cx="48" cy="30" r="4.5" fill="#2a7fb8"/>
+  <circle cx="66" cy="45" r="4.5" fill="#2a7fb8"/>
+  <circle cx="30" cy="68" r="4.5" fill="#2a7fb8"/>
+  <circle cx="66" cy="68" r="4.5" fill="#2a7fb8"/>
+  <circle cx="48" cy="80" r="4.5" fill="#2a7fb8"/>
+  <!-- Hidden node (center) -->
+  <circle cx="48" cy="55" r="6" fill="#14395c"/>
+  <!-- Connections -->
+  <line x1="30" y1="45" x2="48" y2="30" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="30" y1="45" x2="48" y2="55" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="48" y1="30" x2="66" y2="45" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="48" y1="30" x2="48" y2="55" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="66" y1="45" x2="48" y2="55" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="30" y1="68" x2="48" y2="55" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="66" y1="68" x2="48" y2="55" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="30" y1="68" x2="48" y2="80" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="66" y1="68" x2="48" y2="80" stroke="#2a7fb8" stroke-width="1" opacity="0.6"/>
+  <line x1="48" y1="55" x2="48" y2="80" stroke="#2a7fb8" stroke-width="1.2" opacity="0.7"/>
+  <!-- Brain stem -->
+  <line x1="46" y1="88" x2="46" y2="100" stroke="#2a7fb8" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="46" cy="104" rx="10" ry="6" fill="#e8f1f8" stroke="#2a7fb8" stroke-width="1.5"/>
+</g>
+
+<!-- Analysis labels around brain -->
+<g transform="translate(248,110)">
+  <rect x="0" y="0" width="94" height="26" rx="5" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <text x="47" y="17" text-anchor="middle" font-size="9.5" fill="#2a7fb8" font-weight="600">Deep Learning</text>
+</g>
+<g transform="translate(478,110)">
+  <rect x="0" y="0" width="104" height="26" rx="5" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <text x="52" y="17" text-anchor="middle" font-size="9.5" fill="#2a7fb8" font-weight="600">Multimodal Fusion</text>
+</g>
+<g transform="translate(248,218)">
+  <rect x="0" y="0" width="104" height="26" rx="5" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <text x="52" y="17" text-anchor="middle" font-size="9.5" fill="#2a7fb8" font-weight="600">Feature Extraction</text>
+</g>
+<g transform="translate(478,218)">
+  <rect x="0" y="0" width="104" height="26" rx="5" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <text x="52" y="17" text-anchor="middle" font-size="9.5" fill="#2a7fb8" font-weight="600">Biomarker Learning</text>
+</g>
+
+<!-- Connector lines from labels to AI brain -->
+<line x1="342" y1="123" x2="362" y2="145" stroke="#c5d8ea" stroke-width="1"/>
+<line x1="478" y1="123" x2="456" y2="145" stroke="#c5d8ea" stroke-width="1"/>
+<line x1="352" y1="231" x2="373" y2="216" stroke="#c5d8ea" stroke-width="1"/>
+<line x1="478" y1="231" x2="457" y2="216" stroke="#c5d8ea" stroke-width="1"/>
+
+<!-- Arrow Section2 → Section3 -->
+<line x1="464" y1="176" x2="610" y2="176" stroke="#8aaec9" stroke-width="1.8" marker-end="url(#arr)" stroke-dasharray="none"/>
+
+<!-- ============= SECTION 3: DIAGNOSTIC BIOMARKERS ============= -->
+
+<!-- Output 1: Early Diagnosis -->
+<g transform="translate(614,44)">
+  <text x="0" y="16" font-size="10" font-weight="700" fill="#3d6080">Early Diagnosis</text>
+  <!-- Simple timeline with early detection -->
+  <rect x="0" y="22" width="186" height="58" rx="6" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <!-- Timeline axis -->
+  <line x1="12" y1="62" x2="174" y2="62" stroke="#c5d8ea" stroke-width="1"/>
+  <!-- Normal progression curve (gray) -->
+  <path d="M18,58 Q60,56 90,50 Q120,44 160,32" fill="none" stroke="#b0c8d8" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- AI early detection curve (blue - shifted left) -->
+  <path d="M18,58 Q40,56 60,50 Q80,44 110,32" fill="none" stroke="#2a7fb8" stroke-width="2"/>
+  <!-- Detection point (earlier) -->
+  <circle cx="66" cy="48" r="4.5" fill="#2a7fb8"/>
+  <line x1="66" y1="30" x2="66" y2="62" stroke="#2a7fb8" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
+  <!-- Label on point -->
+  <text x="70" y="40" font-size="8" fill="#2a7fb8" font-weight="600">AI detection</text>
+  <!-- Late detection point (gray) -->
+  <circle cx="130" cy="40" r="4.5" fill="none" stroke="#b0c8d8" stroke-width="1.5"/>
+  <line x1="130" y1="28" x2="130" y2="62" stroke="#b0c8d8" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
+  <text x="134" y="38" font-size="8" fill="#8aaec9">Clinical</text>
+  <!-- Axis labels -->
+  <text x="88" y="74" text-anchor="middle" font-size="8" fill="#8aaec9">Disease progression →</text>
+</g>
+
+<!-- Output 2: Subtype Stratification -->
+<g transform="translate(614,145)">
+  <text x="0" y="16" font-size="10" font-weight="700" fill="#3d6080">Subtype Stratification</text>
+  <rect x="0" y="22" width="186" height="68" rx="6" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <!-- Axes -->
+  <line x1="18" y1="78" x2="174" y2="78" stroke="#c5d8ea" stroke-width="1"/>
+  <line x1="18" y1="30" x2="18" y2="78" stroke="#c5d8ea" stroke-width="1"/>
+  <!-- Cluster 1: AD (navy) -->
+  <circle cx="50" cy="52" r="3" fill="#14395c" opacity="0.8"/>
+  <circle cx="58" cy="44" r="3" fill="#14395c" opacity="0.8"/>
+  <circle cx="44" cy="60" r="3" fill="#14395c" opacity="0.8"/>
+  <circle cx="62" cy="58" r="3" fill="#14395c" opacity="0.8"/>
+  <circle cx="52" cy="66" r="3" fill="#14395c" opacity="0.8"/>
+  <circle cx="40" cy="50" r="3" fill="#14395c" opacity="0.8"/>
+  <!-- Ellipse around AD -->
+  <ellipse cx="51" cy="55" rx="18" ry="16" fill="none" stroke="#14395c" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
+  <text x="51" y="43" text-anchor="middle" font-size="8" font-weight="600" fill="#14395c">AD</text>
+  <!-- Cluster 2: PD (accent blue) -->
+  <circle cx="110" cy="46" r="3" fill="#2a7fb8" opacity="0.8"/>
+  <circle cx="120" cy="38" r="3" fill="#2a7fb8" opacity="0.8"/>
+  <circle cx="102" cy="40" r="3" fill="#2a7fb8" opacity="0.8"/>
+  <circle cx="118" cy="52" r="3" fill="#2a7fb8" opacity="0.8"/>
+  <circle cx="108" cy="56" r="3" fill="#2a7fb8" opacity="0.8"/>
+  <ellipse cx="112" cy="47" rx="17" ry="14" fill="none" stroke="#2a7fb8" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
+  <text x="112" y="37" text-anchor="middle" font-size="8" font-weight="600" fill="#2a7fb8">PD</text>
+  <!-- Cluster 3: LBD (light blue) -->
+  <circle cx="150" cy="62" r="3" fill="#7ab4d8" opacity="0.9"/>
+  <circle cx="158" cy="54" r="3" fill="#7ab4d8" opacity="0.9"/>
+  <circle cx="142" cy="56" r="3" fill="#7ab4d8" opacity="0.9"/>
+  <circle cx="156" cy="68" r="3" fill="#7ab4d8" opacity="0.9"/>
+  <circle cx="148" cy="70" r="3" fill="#7ab4d8" opacity="0.9"/>
+  <ellipse cx="151" cy="62" rx="16" ry="13" fill="none" stroke="#7ab4d8" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/>
+  <text x="151" y="52" text-anchor="middle" font-size="8" font-weight="600" fill="#7ab4d8">LBD</text>
+  <!-- Axis labels -->
+  <text x="96" y="88" text-anchor="middle" font-size="8" fill="#8aaec9">Latent space (UMAP / t-SNE)</text>
+</g>
+
+<!-- Output 3: Copathology Detection -->
+<g transform="translate(614,255)">
+  <text x="0" y="16" font-size="10" font-weight="700" fill="#3d6080">Copathology Detection</text>
+  <rect x="0" y="22" width="186" height="52" rx="6" fill="#fff" stroke="#c5d8ea" stroke-width="1"/>
+  <!-- Heatmap grid showing copathology co-occurrence -->
+  <!-- Row/column labels -->
+  <text x="30" y="38" text-anchor="middle" font-size="8" fill="#5a7a96">Aβ</text>
+  <text x="58" y="38" text-anchor="middle" font-size="8" fill="#5a7a96">Tau</text>
+  <text x="86" y="38" text-anchor="middle" font-size="8" fill="#5a7a96">α-syn</text>
+  <text x="114" y="38" text-anchor="middle" font-size="8" fill="#5a7a96">TDP43</text>
+  <!-- Heatmap cells -->
+  <!-- Row 1 (Aβ) -->
+  <rect x="16" y="40" width="22" height="22" rx="2" fill="#14395c" opacity="0.9"/>
+  <rect x="44" y="40" width="22" height="22" rx="2" fill="#2a7fb8" opacity="0.75"/>
+  <rect x="72" y="40" width="22" height="22" rx="2" fill="#7ab4d8" opacity="0.6"/>
+  <rect x="100" y="40" width="22" height="22" rx="2" fill="#c8dcea" opacity="0.5"/>
+  <!-- Row 2 (Tau) -->
+  <rect x="16" y="44" width="22" height="22" rx="2" fill="#2a7fb8" opacity="0.75"/>
+  <!-- Combined label -->
+  <text x="134" y="52" font-size="8.5" fill="#14395c" font-weight="600">Co-pathology</text>
+  <text x="134" y="64" font-size="8" fill="#5a7a96">overlap analysis</text>
+  <!-- Color scale bar -->
+  <defs>
+    <linearGradient id="heatScale" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8dcea"/>
+      <stop offset="100%" stop-color="#14395c"/>
+    </linearGradient>
+  </defs>
+  <rect x="134" y="40" width="44" height="8" rx="2" fill="url(#heatScale)" stroke="#c5d8ea" stroke-width="0.5"/>
+  <text x="134" y="38" font-size="7" fill="#8aaec9">low</text>
+  <text x="174" y="38" font-size="7" fill="#8aaec9" text-anchor="end">high</text>
+</g>
+
+<!-- Connecting arrows within Section 3 -->
+<line x1="707" y1="124" x2="707" y2="143" stroke="#c5d8ea" stroke-width="1.2" marker-end="url(#arr)"/>
+<line x1="707" y1="225" x2="707" y2="253" stroke="#c5d8ea" stroke-width="1.2" marker-end="url(#arr)"/>
+
+</svg>

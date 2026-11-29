@@ -27,7 +27,7 @@
 
   /* ---------------- research page ---------------- */
   $('#researchBlocks').innerHTML = RESEARCH.map(r => `
-    <div class="rblock" id="${r.id}">
+    <div class="${'rblock' + (r.wide ? ' rblock--fw' : '')}" id="${r.id}">
       <div class="rtext">
         <div class="rnum">${r.num}</div>
         <h3>${esc(r.title)}</h3>
