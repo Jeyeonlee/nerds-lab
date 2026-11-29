@@ -116,13 +116,15 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
 .card .cnum{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--accent);margin-bottom:8px}
 
 /* ---------- research ---------- */
-.rblock{display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:center;margin-bottom:72px}
+.rblock{display:grid;grid-template-columns:360px 1fr;gap:72px;align-items:start;margin-bottom:80px}
 .rblock:last-child{margin-bottom:0}
 .rblock:nth-child(even){grid-template-columns:380px 1fr}
 .rblock:nth-child(even) .rtext{order:2}
 .rfig{border-radius:10px;overflow:hidden;background:#f4f8fc}
-      .rblock--fw{grid-template-columns:1fr;gap:0}
-      .rblock--fw .rtext{max-width:760px}
+      .rcol-title{padding-right:8px}
+      .rcol-title h3{font-size:27px;margin-bottom:16px}
+      .rcol-title .tags{margin-top:28px}
+      .rcol-body .rlead{margin-top:0}
 .rfig img{width:100%;display:block}
 
 .rnum{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.18em;margin-bottom:12px}
@@ -263,8 +265,7 @@ footer a{color:#b9c8d6}
 @media(max-width:900px){
 
 
-  .rblock,.rblock:nth-child(even){grid-template-columns:1fr;gap:32px}
-  .rblock:nth-child(even) .rtext{order:0}
+  .rblock{grid-template-columns:1fr;gap:28px}
   .rfig{max-width:460px}
   .grid-people{grid-template-columns:repeat(3,1fr)}
   .cgrid{grid-template-columns:1fr;gap:34px}

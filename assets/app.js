@@ -27,13 +27,15 @@
 
   /* ---------------- research page ---------------- */
   $('#researchBlocks').innerHTML = RESEARCH.map(r => `
-    <div class="rblock rblock--fw" id="${r.id}">
-      <div class="rtext">
+    <div class="rblock" id="${r.id}">
+      <div class="rcol-title">
         <div class="rnum">${r.num}</div>
         <h3>${esc(r.title)}</h3>
+        <ul class="tags">${r.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+      </div>
+      <div class="rcol-body">
         <p class="rlead">${esc(r.lead)}</p>
         <p>${esc(r.body)}</p>
-        <ul class="tags">${r.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
       </div>
     </div>`).join('');
 
