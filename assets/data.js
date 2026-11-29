@@ -9,8 +9,8 @@ const SITE = {
   labFull: "Neural Data Science Lab",
   tagline: "Neural Data Science Lab at Hanyang University.",
   intro:
-    "Our lab develops computational methods for neuroimaging and physiological signal analysis, " +
-    "with applications in neurodegenerative disease and continuous health monitoring.",
+    "We study the brain using computational and data-driven methods — " +
+    "bridging neuroimaging, physiological signals, and machine learning to uncover the mechanisms of neurodegenerative disease.",
   affiliation: "Department of Biomedical Engineering, College of Medicine, Hanyang University",
   contact: {
     address:
