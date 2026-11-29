@@ -27,7 +27,7 @@
 
   /* ---------------- research page ---------------- */
   $('#researchBlocks').innerHTML = RESEARCH.map(r => `
-    <div class="${'rblock' + (r.wide ? ' rblock--fw' : '')}" id="${r.id}">
+    <div class="rblock rblock--fw" id="${r.id}">
       <div class="rtext">
         <div class="rnum">${r.num}</div>
         <h3>${esc(r.title)}</h3>
@@ -35,9 +35,6 @@
         <p>${esc(r.body)}</p>
         <ul class="tags">${r.tags.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
       </div>
-      ${r.figs && r.figs.length
-        ? `<div class="rfig-gallery">${r.figs.map(fi=>`<figure class="rfig-card"><a href="https://doi.org/${esc(fi.doi)}" target="_blank" rel="noopener"><img src="${esc(fi.src)}" alt="${esc(fi.label)}" loading="lazy"><figcaption>${esc(fi.label)}&nbsp;↗</figcaption></a></figure>`).join('')}</div>`
-        : r.fig ? `<figure class="rfig"><img src="${r.fig}" alt="${esc(r.title)}" loading="lazy"></figure>` : ''}
     </div>`).join('');
 
   /* ---------------- funding ---------------- */
