@@ -14,7 +14,7 @@ const SITE = {
   affiliation: "Department of Biomedical Engineering, College of Medicine, Hanyang University",
   contact: {
     address:
-      "Room 210, 2nd Medical Building, Hanyang University,<br>222 Wangsimni-ro, Seongdong-gu, Seoul 04763, Korea",
+      "Room 519, 1st Medical Building, Hanyang University,<br>222 Wangsimni-ro, Seongdong-gu, Seoul 04763, Korea",
     /* 아이디와 도메인은 화면에서 합쳐 표시됩니다. */
     emailUser: "jeyeonlee",
     emailDomain: "hanyang.ac.kr",
