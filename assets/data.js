@@ -107,6 +107,7 @@ const ALUMNI = [
 const NEWS = [
   { date: "2026.10", text: "<strong>Yurim Choi</strong> published \"Reply: Cerebral hypoperfusion, not amyloid, initiates the brain-first subtype in Lewy body dementia\" in <em>Brain</em>." },
   { date: "2026.08", text: "<strong>Junyong Jang</strong> published \"Alterations in regional cerebral perfusion in drug-induced Parkinsonism: spatial covariance analyses of early-phase <sup>18</sup>F-FP-CIT PET data\" in <em>Parkinsonism &amp; Related Disorders</em>." },
+  { date: "2026.12", text: "<strong>Donghun Kang</strong> published \"Prognostic relevance of heart rate variability for cognitive outcomes in early Parkinson's disease\" in <em>Journal of Movement Disorders</em>." },
   { date: "2026.10", text: "<strong>Donghun Kang</strong> published \"Analysis of taVNS effects on baroreflex sensitivity and autonomic nervous system regulation during head-up tilt test\" in <em>Scientific Reports</em>." },
   { date: "2026.09", text: "The lab was awarded a <strong>보건복지부 한국형 ARPA-H</strong> grant for <em>CHAIN: 헬스케어 Agentic AI 통합 네트워크</em> (2026–2030)." },
   { date: "2026.07", text: "<strong>Youngseok Choi</strong> received the <strong>Student Best Poster Award</strong> from the ISTAART Lewy Body Dementias PIA at <strong>AAIC 2026</strong> (London, 12–15 July) for \"Visuospatial dysfunction and dementia risk in Parkinson's disease\"." },
