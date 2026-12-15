@@ -224,7 +224,7 @@ const JOURNALS = {
    me:2 = 저자 목록에 "Lee J"가 두 번 나올 때 두 번째가 Jeyeon Lee인 경우(기본은 첫 번째). */
 const PUBS = [
   /* 2026 */
-  { y:2026, ca:true, a:"Kang D, Lee W, Kim KM, Na HK, Kim YJ, Lee J, Chung SJ", t:"Prognostic relevance of heart rate variability for cognitive outcomes in early Parkinson’s disease", j:"Journal of Movement Disorders", d:"10.14802/jmd.26287" },
+  { y:2026, a:"Kang D, Lee W, Kim KM, Na HK, Kim YJ, Lee J, Chung SJ", t:"Prognostic relevance of heart rate variability for cognitive outcomes in early Parkinson’s disease", j:"Journal of Movement Disorders", d:"10.14802/jmd.26287" },
   { y:2026, a:"Yook S, Shao X, Huang Z, Park G, Chai Y, Jun JS, Toga AW, Jang DP, …, Lee J", t:"Blood–brain barrier water exchange is associated with sleep–wake state and electroencephalographic delta power in humans", j:"Sleep, zsag316", d:"10.1093/sleep/zsag316" },
   { y:2026, me:2, a:"Kim J, Kang D, Lee J, Han J, Lee J, Yi MK, Kim BS, Kim HJ, Park J, Kim IY", t:"Effects of Ambulatory Blood Pressure Monitoring During Polysomnography on Sleep Indices and EEG Power", j:"Journal of Clinical Medicine, 15(21), 8759", d:"10.3390/jcm15218759" },
   { y:2026, ca:true, a:"Chung SJ, Sun Y, Choi Y, Lee PH, Lee J", t:"Heterogeneous evolutionary trajectories of striatal dopamine depletion and cerebral hypoperfusion in Parkinson's disease", j:"Parkinsonism & Related Disorders, 152", d:"10.1016/j.parkreldis.2026.108725" },
